@@ -38,7 +38,10 @@ export const gitSkills: GitSkill[] = [
     ],
     helpLinks: [
       { title: "Git 官方文档 - git-init", url: "https://git-scm.com/docs/git-init" },
-      { title: "Pro Git 书籍 - 获取 Git 仓库", url: "https://git-scm.com/book/zh/v2/Git-%E5%9F%BA%E7%A1%80-%E8%8E%B7%E5%8F%96-Git-%E4%BB%93%E5%BA%93" }
+      { title: "Pro Git - 获取 Git 仓库", url: "https://git-scm.com/book/zh/v2/Git-%E5%9F%BA%E7%A1%80-%E8%8E%B7%E5%8F%96-Git-%E4%BB%93%E5%BA%93" },
+      { title: "GitHub 指南 - 创建新仓库", url: "https://docs.github.com/zh/get-started/start-your-journey/create-a-repo" },
+      { title: "Oh Shit Git - 常见问题解决", url: "https://ohshitgit.com/zh" },
+      { title: "Learn Git Branching 交互教程", url: "https://learngitbranching.js.org/?locale=zh_CN" }
     ]
   },
   {
@@ -68,7 +71,9 @@ export const gitSkills: GitSkill[] = [
     ],
     helpLinks: [
       { title: "Git 官方文档 - git-clone", url: "https://git-scm.com/docs/git-clone" },
-      { title: "GitHub 文档 - 克隆仓库", url: "https://docs.github.com/zh/repositories/creating-and-managing-repositories/cloning-a-repository" }
+      { title: "GitHub 文档 - 克隆仓库", url: "https://docs.github.com/zh/repositories/creating-and-managing-repositories/cloning-a-repository" },
+      { title: "GitHub Skills - 克隆实践课程", url: "https://skills.github.com/" },
+      { title: "Atlassian - git clone 教程", url: "https://www.atlassian.com/zh/git/tutorials/setting-up-a-repository/git-clone" }
     ]
   },
   {
@@ -101,7 +106,10 @@ export const gitSkills: GitSkill[] = [
     ],
     helpLinks: [
       { title: "Git 官方文档 - git-branch", url: "https://git-scm.com/docs/git-branch" },
-      { title: "Pro Git - 分支简介", url: "https://git-scm.com/book/zh/v2/Git-%E5%88%86%E6%94%AF-%E5%88%86%E6%94%AF%E7%AE%80%E4%BB%8B" }
+      { title: "Pro Git - 分支简介", url: "https://git-scm.com/book/zh/v2/Git-%E5%88%86%E6%94%AF-%E5%88%86%E6%94%AF%E7%AE%80%E4%BB%8B" },
+      { title: "Learn Git Branching 可视化教程", url: "https://learngitbranching.js.org/?locale=zh_CN" },
+      { title: "Atlassian - Git 分支教程", url: "https://www.atlassian.com/zh/git/tutorials/using-branches" },
+      { title: "GitHub 文档 - 关于分支", url: "https://docs.github.com/zh/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-branches" }
     ]
   },
   {
@@ -135,7 +143,10 @@ export const gitSkills: GitSkill[] = [
     ],
     helpLinks: [
       { title: "Git 官方文档 - git-commit", url: "https://git-scm.com/docs/git-commit" },
-      { title: "Conventional Commits 规范", url: "https://www.conventionalcommits.org/zh-hans/v1.0.0/" }
+      { title: "Conventional Commits 规范", url: "https://www.conventionalcommits.org/zh-hans/v1.0.0/" },
+      { title: "如何写好 Commit Message", url: "https://cbea.ms/git-commit/" },
+      { title: "Oh Shit Git - 撤销提交", url: "https://ohshitgit.com/zh" },
+      { title: "Atlassian - git commit 教程", url: "https://www.atlassian.com/zh/git/tutorials/saving-changes/git-commit" }
     ]
   },
   {
@@ -167,7 +178,9 @@ export const gitSkills: GitSkill[] = [
     ],
     helpLinks: [
       { title: "Git 官方文档 - git-push", url: "https://git-scm.com/docs/git-push" },
-      { title: "Atlassian Git 教程 - git push", url: "https://www.atlassian.com/zh/git/tutorials/syncing/git-push" }
+      { title: "Atlassian - git push 教程", url: "https://www.atlassian.com/zh/git/tutorials/syncing/git-push" },
+      { title: "GitHub 文档 - 推送提交到远程", url: "https://docs.github.com/zh/get-started/getting-started-with-git/pushing-commits-to-a-remote-repository" },
+      { title: "Stack Overflow - push rejected 问题", url: "https://stackoverflow.com/questions/10298291/cant-push-to-github-because-of-remote-rejected" }
     ]
   },
   {
@@ -200,7 +213,10 @@ export const gitSkills: GitSkill[] = [
     ],
     helpLinks: [
       { title: "Git 官方文档 - git-pull", url: "https://git-scm.com/docs/git-pull" },
-      { title: "Pro Git - 分支与变基", url: "https://git-scm.com/book/zh/v2/Git-%E5%88%86%E6%94%AF-%E5%8F%98%E5%9F%BA" }
+      { title: "Pro Git - 分支与变基", url: "https://git-scm.com/book/zh/v2/Git-%E5%88%86%E6%94%AF-%E5%8F%98%E5%9F%BA" },
+      { title: "Atlassian - git pull 教程", url: "https://www.atlassian.com/zh/git/tutorials/syncing/git-pull" },
+      { title: "Atlassian - git fetch 教程", url: "https://www.atlassian.com/zh/git/tutorials/syncing/git-fetch" },
+      { title: "GitHub 文档 - 同步远程仓库", url: "https://docs.github.com/zh/get-started/getting-started-with-git/syncing-a-remote-repository" }
     ]
   },
   {
@@ -233,7 +249,10 @@ export const gitSkills: GitSkill[] = [
     ],
     helpLinks: [
       { title: "Git 官方文档 - git-merge", url: "https://git-scm.com/docs/git-merge" },
-      { title: "Pro Git - 基本分支与合并", url: "https://git-scm.com/book/zh/v2/Git-%E5%88%86%E6%94%AF-%E5%9F%BA%E6%9C%AC%E5%88%86%E6%94%AF%E4%B8%8E%E5%90%88%E5%B9%B6" }
+      { title: "Pro Git - 基本分支与合并", url: "https://git-scm.com/book/zh/v2/Git-%E5%88%86%E6%94%AF-%E5%9F%BA%E6%9C%AC%E5%88%86%E6%94%AF%E4%B8%8E%E5%90%88%E5%B9%B6" },
+      { title: "Learn Git Branching - 合并演练", url: "https://learngitbranching.js.org/?locale=zh_CN" },
+      { title: "GitHub 文档 - 合并冲突解决", url: "https://docs.github.com/zh/pull-requests/collaborating-with-pull-requests/addressing-merge-conflicts/about-merge-conflicts" },
+      { title: "Atlassian - Git 合并教程", url: "https://www.atlassian.com/zh/git/tutorials/using-branches/git-merge" }
     ]
   },
   {
@@ -266,7 +285,10 @@ export const gitSkills: GitSkill[] = [
     ],
     helpLinks: [
       { title: "Git 官方文档 - git-rebase", url: "https://git-scm.com/docs/git-rebase" },
-      { title: "Pro Git - 重写历史", url: "https://git-scm.com/book/zh/v2/Git-%E5%B7%A5%E5%85%B7-%E9%87%8D%E5%86%99%E5%8E%86%E5%8F%B2" }
+      { title: "Pro Git - 变基", url: "https://git-scm.com/book/zh/v2/Git-%E5%88%86%E6%94%AF-%E5%8F%98%E5%9F%BA" },
+      { title: "Learn Git Branching - Rebase 可视化", url: "https://learngitbranching.js.org/?locale=zh_CN" },
+      { title: "Atlassian - Git Rebase 教程", url: "https://www.atlassian.com/zh/git/tutorials/rewriting-history/git-rebase" },
+      { title: "Oh Shit Git - Rebase 补救", url: "https://ohshitgit.com/zh" }
     ]
   },
   {
@@ -300,7 +322,9 @@ export const gitSkills: GitSkill[] = [
     ],
     helpLinks: [
       { title: "Git 官方文档 - git-stash", url: "https://git-scm.com/docs/git-stash" },
-      { title: "Atlassian - Git stash", url: "https://www.atlassian.com/zh/git/tutorials/saving-changes/git-stash" }
+      { title: "Atlassian - Git Stash 教程", url: "https://www.atlassian.com/zh/git/tutorials/saving-changes/git-stash" },
+      { title: "Pro Git - 贮藏与清理", url: "https://git-scm.com/book/zh/v2/Git-%E5%B7%A5%E5%85%B7-%E8%B4%AE%E8%97%8F%E4%B8%8E%E6%B8%85%E7%90%86" },
+      { title: "Oh Shit Git - Stash 技巧", url: "https://ohshitgit.com/zh" }
     ]
   },
   {
@@ -334,7 +358,9 @@ export const gitSkills: GitSkill[] = [
     ],
     helpLinks: [
       { title: "Git 官方文档 - git-log", url: "https://git-scm.com/docs/git-log" },
-      { title: "Pro Git - 查看提交历史", url: "https://git-scm.com/book/zh/v2/Git-%E5%9F%BA%E7%A1%80-%E6%9F%A5%E7%9C%8B%E6%8F%90%E4%BA%A4%E5%8E%86%E5%8F%B2" }
+      { title: "Pro Git - 查看提交历史", url: "https://git-scm.com/book/zh/v2/Git-%E5%9F%BA%E7%A1%80-%E6%9F%A5%E7%9C%8B%E6%8F%90%E4%BA%A4%E5%8E%86%E5%8F%B2" },
+      { title: "Atlassian - Git Log 教程", url: "https://www.atlassian.com/zh/git/tutorials/comparing-workflows" },
+      { title: "Stack Overflow - Git Log 技巧", url: "https://stackoverflow.com/questions/1838873/visualizing-branch-topology-in-git" }
     ]
   },
   {
@@ -366,7 +392,10 @@ export const gitSkills: GitSkill[] = [
     ],
     helpLinks: [
       { title: "Git 官方文档 - git-reset", url: "https://git-scm.com/docs/git-reset" },
-      { title: "Atlassian - 重置、检查和恢复", url: "https://www.atlassian.com/zh/git/tutorials/resetting-checking-out-and-reverting" }
+      { title: "Atlassian - 重置与恢复", url: "https://www.atlassian.com/zh/git/tutorials/resetting-checking-out-and-reverting" },
+      { title: "Oh Shit Git - 撤销操作补救", url: "https://ohshitgit.com/zh" },
+      { title: "Pro Git - 撤销操作", url: "https://git-scm.com/book/zh/v2/Git-%E5%9F%BA%E7%A1%80-%E6%92%A4%E9%94%80%E6%93%8D%E4%BD%9C" },
+      { title: "Stack Overflow - Reset vs Revert", url: "https://stackoverflow.com/questions/8728043/what-are-the-differences-between-git-reset-and-git-revert" }
     ]
   },
   {
@@ -400,7 +429,9 @@ export const gitSkills: GitSkill[] = [
     ],
     helpLinks: [
       { title: "Git 官方文档 - git-tag", url: "https://git-scm.com/docs/git-tag" },
-      { title: "Pro Git - 打标签", url: "https://git-scm.com/book/zh/v2/Git-%E5%9F%BA%E7%A1%80-%E6%89%93%E6%A0%87%E7%AD%BE" }
+      { title: "Pro Git - 打标签", url: "https://git-scm.com/book/zh/v2/Git-%E5%9F%BA%E7%A1%80-%E6%89%93%E6%A0%87%E7%AD%BE" },
+      { title: "Atlassian - Git Tag 教程", url: "https://www.atlassian.com/zh/git/tutorials/inspecting-a-repository/git-tag" },
+      { title: "GitHub 文档 - 管理标签", url: "https://docs.github.com/zh/repositories/releasing-projects-on-github/managing-releases-in-a-repository" }
     ]
   },
   {
@@ -434,7 +465,9 @@ export const gitSkills: GitSkill[] = [
     ],
     helpLinks: [
       { title: "Git 官方文档 - git-cherry-pick", url: "https://git-scm.com/docs/git-cherry-pick" },
-      { title: "Git Cherry Pick 最佳实践", url: "https://www.atlassian.com/zh/git/tutorials/cherry-pick" }
+      { title: "Atlassian - Cherry Pick 教程", url: "https://www.atlassian.com/zh/git/tutorials/cherry-pick" },
+      { title: "Pro Git - 重写历史", url: "https://git-scm.com/book/zh/v2/Git-%E5%B7%A5%E5%85%B7-%E9%87%8D%E5%86%99%E5%8E%86%E5%8F%B2" },
+      { title: "Stack Overflow - Cherry Pick 用法", url: "https://stackoverflow.com/questions/12632369/how-to-git-cherry-pick-only-changes-to-certain-files" }
     ]
   },
   {
@@ -466,8 +499,10 @@ export const gitSkills: GitSkill[] = [
       }
     ],
     helpLinks: [
-      { title: "Git 官方文档 - submodules", url: "https://git-scm.com/docs/git-submodule" },
-      { title: "Pro Git - 子模块", url: "https://git-scm.com/book/zh/v2/Git-%E5%B7%A5%E5%85%B7-%E5%AD%90%E6%A8%A1%E5%9D%97" }
+      { title: "Git 官方文档 - git-submodule", url: "https://git-scm.com/docs/git-submodule" },
+      { title: "Pro Git - 子模块", url: "https://git-scm.com/book/zh/v2/Git-%E5%B7%A5%E5%85%B7-%E5%AD%90%E6%A8%A1%E5%9D%97" },
+      { title: "Atlassian - Git Submodule 教程", url: "https://www.atlassian.com/zh/git/tutorials/git-submodule" },
+      { title: "GitHub 文档 - 子模块最佳实践", url: "https://docs.github.com/zh/repositories/creating-and-managing-repositories/about-git-submodules" }
     ]
   },
   {
@@ -500,8 +535,10 @@ export const gitSkills: GitSkill[] = [
     ],
     helpLinks: [
       { title: "GitHub Flow 文档", url: "https://docs.github.com/zh/get-started/quickstart/github-flow" },
-      { title: "Git Flow 图解", url: "https://www.atlassian.com/zh/git/tutorials/comparing-workflows/gitflow-workflow" },
-      { title: "Pro Git - 分布式 Git", url: "https://git-scm.com/book/zh/v2/%E5%88%86%E5%B8%83%E5%BC%8F-Git-%E5%88%86%E5%B8%83%E5%BC%8F%E5%B7%A5%E4%BD%9C%E6%B5%81" }
+      { title: "Atlassian - Git Flow 工作流", url: "https://www.atlassian.com/zh/git/tutorials/comparing-workflows/gitflow-workflow" },
+      { title: "Pro Git - 分布式工作流", url: "https://git-scm.com/book/zh/v2/%E5%88%86%E5%B8%83%E5%BC%8F-Git-%E5%88%86%E5%B8%83%E5%BC%8F%E5%B7%A5%E4%BD%9C%E6%B5%81" },
+      { title: "GitHub Skills - 协作课程", url: "https://skills.github.com/" },
+      { title: "Trunk Based Development", url: "https://trunkbaseddevelopment.com/" }
     ]
   }
 ];
