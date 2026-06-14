@@ -1,5 +1,5 @@
 import type { Plugin } from "vite";
-import { runGitCommand, resetSandbox, getSandboxInfo, createTestFile, listSandboxFiles } from "./gitService";
+import { runCommand, resetSandbox, getSandboxInfo, createTestFile, listSandboxFiles } from "./gitService";
 
 export function gitApiPlugin(): Plugin {
   return {
@@ -28,7 +28,7 @@ export function gitApiPlugin(): Plugin {
               return;
             }
 
-            const result = await runGitCommand(command);
+            const result = await runCommand(command);
             res.statusCode = 200;
             res.setHeader("Content-Type", "application/json");
             res.end(JSON.stringify(result));

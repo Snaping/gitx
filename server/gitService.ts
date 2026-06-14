@@ -31,18 +31,14 @@ export function resetSandbox() {
 }
 
 function sanitizeCommand(cmd: string): string {
-  const trimmed = cmd.trim();
-  if (trimmed.startsWith("$ ")) {
-    return trimmed.slice(2).trim();
-  }
-  return trimmed;
+  return cmd.trim();
 }
 
 function isSafeCommand(cmd: string): { safe: boolean; reason?: string } {
   const lower = cmd.toLowerCase();
   const dangerousPatterns = [
-    /rm\s+-rf\s+\/\s*$/,
-    /rm\s+-rf\s+\.\.\s*$/,
+    /(^|\s)rm\s+-rf\s+\/\s*$/,
+    /(^|\s)rm\s+-rf\s+\.\.\s*$/,
     /;\s*rm\s+-rf/,
     /\|\s*rm\s+-rf/,
     /&&\s*rm\s+-rf/,
@@ -53,19 +49,13 @@ function isSafeCommand(cmd: string): { safe: boolean; reason?: string } {
   ];
   for (const pattern of dangerousPatterns) {
     if (pattern.test(lower)) {
-      return { safe: false, reason: "命令包含危险操作，已被拦截" };
+      return { safe: false, reason: "命令包含危险操作，已被安全策略拦截" };
     }
   }
   return { safe: true };
 }
 
-function extractGitCommand(fullCmd: string): string {
-  let cmd = sanitizeCommand(fullCmd);
-  cmd = cmd.replace(/^git\s+/, "");
-  return cmd;
-}
-
-export function runGitCommand(
+export function runCommand(
   rawCommand: string,
   cwd?: string
 ): Promise<{
@@ -77,8 +67,22 @@ export function runGitCommand(
 }> {
   return new Promise((resolve) => {
     const sandboxDir = cwd || ensureSandbox();
-    const gitArgs = extractGitCommand(rawCommand);
-    const fullCmd = `git ${gitArgs}`;
+    let fullCmd = sanitizeCommand(rawCommand);
+
+    if (!fullCmd) {
+      resolve({
+        success: false,
+        command: "",
+        stdout: "",
+        stderr: "命令为空",
+        exitCode: 1,
+      });
+      return;
+    }
+
+    if (!/^git\s/i.test(fullCmd)) {
+      fullCmd = `git ${fullCmd}`;
+    }
 
     const safetyCheck = isSafeCommand(fullCmd);
     if (!safetyCheck.safe) {
@@ -102,8 +106,11 @@ export function runGitCommand(
       });
     }, 15000);
 
+    const isWin = os.platform() === "win32";
+    const shellCmd = isWin ? `chcp 65001 >nul 2>&1 && ${fullCmd}` : fullCmd;
+
     exec(
-      fullCmd,
+      shellCmd,
       {
         cwd: sandboxDir,
         timeout: 15000,
@@ -113,6 +120,7 @@ export function runGitCommand(
           GIT_TERMINAL_PROMPT: "0",
           GIT_SSH_COMMAND: "ssh -o BatchMode=yes",
         },
+        shell: isWin ? "cmd.exe" : undefined,
       },
       (error, stdout, stderr) => {
         clearTimeout(timeout);
